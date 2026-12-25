@@ -1,4 +1,4 @@
-# Home-TV#
+# Home-TV
 
 A personal, non-commercial movie & TV library app for my own PC and TV at home.
 
@@ -20,4 +20,5 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## Contact
 
-Personal project, maintained by <Majesta008>.
+Personal project, maintained by Majesta008.
+
